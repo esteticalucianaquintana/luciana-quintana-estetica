@@ -64,10 +64,11 @@
 .masthead #install-app{margin-left:auto;background:#444;color:white;white-space:nowrap;font:inherit;font-size:clamp(11px,2.8vw,14px);min-height:44px;padding:0 .65em}
 @media(max-width:480px){.masthead:has(#install-app:not([hidden])){gap:6px}.masthead:has(#install-app:not([hidden])) .brand{font-size:clamp(17px,4.6vw,23px)}}
 
-/* Encuadre adaptable de Luciana en escritorio; no altera la portada móvil. */
+/* Encuadre adaptable de Luciana en escritorio; transición continua del fondo. */
 @media(min-width:760px){
-.portrait-banner .campaign-image{position:relative!important;overflow:hidden;background:linear-gradient(90deg,#c4bfb9 0%,#ccc5bf 60%,#d4ceca 100%)}
-.portrait-banner .campaign-image img{position:absolute!important;inset:0 auto auto 50%!important;transform:translateX(-50%)!important;height:max(100%,min(130%,380px))!important;width:auto!important;max-width:100%!important;object-fit:contain!important;object-position:center top!important;mask-image:linear-gradient(to right,transparent,#000 12%,#000 95%,transparent)}
+.campaign.portrait-banner{background:linear-gradient(105deg,#c4bfb9 0%,#c4bfb9 40%,#cbc5bf 76%,#d6d0cb 100%)}
+.portrait-banner .campaign-image{position:relative!important;overflow:hidden;background:transparent;mask-image:linear-gradient(to right,transparent,#000 24%)}
+.portrait-banner .campaign-image img{position:absolute!important;inset:0 0 auto auto!important;transform:none!important;height:max(100%,min(130%,380px))!important;width:auto!important;max-width:none!important;object-fit:contain!important;object-position:right top!important;mask-image:linear-gradient(to right,transparent 0%,#000 32%,#000 100%)}
 }
 
 /* Portada móvil compacta: encabezado, tratamientos y accesos en una sola vista. */
